@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewpoint" content="width=device-width,initial-scale=1.0">
+    <meta name=""description" content="ჩემი HTML ლექსიკონი - ყველა გავლილი თეგი">
+    <title>ჩემი HTML ლექსიკონი</title>
+    <link rel=""icon" href=""icon.png">
+    <style>
+        body {font-family: sans-serif; max-width: 900px;margin: auto; padding: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+    <h1>ჩემი HTML ლექსიკონი</h1>
+    <nav>
+      <ul>
+        <li><a href="#text">ტექსტი</a></li>
+        <li><a href="#lists">სიები</a></li>
+        <li><a href="#media">სურათი</a></li>
+        <li><a href="#table">ცხრილი</a></li>
+        <li><a href="#form">ფორმა</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section id="text">
+      <h2>ტექსტის თეგები</h2>
+      <h3>სათაური h3</h3>
+      <h4>სათაური h4</h4>
+      <h5>სათაური h5</h5>
+      <h6>სათაური h6</h6>
+
+      <p>ეს არის აბზაცი, სადაც <strong>მნიშვნელოვანი</strong> და <em>ხაზგასმული</em> სიტყვებია.</p>
+      <p>აქ არის <mark>მონიშნული</mark> ტექსტი და <small>პატარა ტექსტი</small>.</p>
+      <p>ეს <span>span</span>-ია, ხოლო ახლა ახალ ხაზზე გადავალ:<br>უკვე ახალ ხაზზე ვარ.</p>
+
+      <!-- ★ ახალი ტექსტის თეგები -->
+      <p><b>მუქი (b)</b>, <i>დახრილი (i)</i>, <u>ხაზგასმული (u)</u>, <s>გადახაზული (s)</s></p>
+      <p>H<sub>2</sub>O და 10<sup>2</sup></p>
+      <p><abbr title="HyperText Markup Language">HTML</abbr> — მიიტანე მაუსი სიტყვაზე</p>
+      <p>კოდის მაგალითი: <code>&lt;p&gt;გამარჯობა&lt;/p&gt;</code></p>
+      <pre>
+        <blockquote>
+        „ხელოვნება გრძელია, სიცოცხლე — მოკლე.“
+        <cite>— ჰიპოკრატე</cite>
+      </blockquote>
+
+      <p>დღეს არის <time datetime="2026-12-17">17 დეკემბერი</time>.</p>
+      <hr>
+    </section>
+     <section id="lists">
+      <h2>სიები</h2>
+
+      <h3>დაუნომრავი სია</h3>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+
+      <h3>დანომრილი სია</h3>
+      <ol>
+        <li>ვქმნი ფაილს</li>
+        <li>ვწერ კოდს</li>
+        <li>ვინახავ</li>
+      </ol>
+      <h3>ტერმინები</h3>
+      <dl>
+        <dt>HTML</dt>
+        <dd>ვებგვერდის ჩონჩხი</dd>
+        <dt>CSS</dt>
+        <dd>ვებგვერდის დიზაინი</dd>
+      </dl>
+
+      <p>ბმული: <a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a></p>
+      <hr>
+    </section>
+    <section id="media">
+      <h2>სურათი</h2>
+      <figure>
+        <img src="photo.jpg" alt="ჩემი სურათი" width="300">
+        <figcaption>სურათის წარწერა</figcaption>
+      </figure>
+      <section id="table">
+      <h2>ცხრილი</h2>
+      <table border="1">
+        <caption>ჩემი კვირის განრიგი</caption>
+        <thead>
+          <tr>
+            <th>დღე</th>
+            <th>საქმე</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ორშაბათი</td>
+            <td>ლექცია</td>
+          </tr>
+          <tr>
+            <td>სამშაბათი</td>
+            <td>დავალება</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="2">სულ: 2 დღე</td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <details>
+        <summary>დააჭირე და გაიშლება</summary>
+        <p>ეს ტექსტი დამალული იყო.</p>
+      </details>
+      <hr>
+    </section>
+    <fieldset>
+          <legend>პირადი ინფორმაცია</legend>
+
+          <label for="name">სახელი:</label>
+          <input type="text" id="name" name="name" placeholder="სახელი" required>
+          <br>
+
+          <label for="email">ელფოსტა:</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required>
+          <br>
+
+          <label for="password">პაროლი:</label>
+          <input type="password" id="password" name="password" minlength="6">
+          <br>
+
+          <label for="age">ასაკი:</label>
+          <input type="number" id="age" name="age" min="1" max="120">
+          <br>
+
+          <label for="birthday">დაბადების თარიღი:</label>
+          <input type="date" id="birthday" name="birthday">
+          <br>
+
+          <label for="phone">ტელეფონი:</label>
+          <input type="tel" id="phone" name="phone">
+          <br>
+
+          <label for="color">საყვარელი ფერი:</label>
+          <input type="color" id="color" name="color">
+        </fieldset>
+
+        <fieldset>
+          <legend>არჩევანი</legend>
+          <p>სქესი:</p>
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">მდედრობითი</label>
+          <input type="radio" id="male" name="gender" value="male">
+          <label for="male">მამრობითი</label>
+          <p>რა გაინტერესებს:</p>
+          <input type="checkbox" id="html" name="skills" value="html">
+          <label for="html">HTML</label>
+          <input type="checkbox" id="css" name="skills" value="css">
+          <label for="css">CSS</label>
+          <br><br>
+
+          <label for="city">ქალაქი:</label>
+          <select id="city" name="city">
+            <optgroup label="აღმოსავლეთი">
+              <option>თბილისი</option>
+              <option>რუსთავი</option>
+            </optgroup>
+            <optgroup label="დასავლეთი">
+              <option>ქუთაისი</option>
+              <option>ბათუმი</option>
+            </optgroup>
+          </select>
+          <br><br>
+          <label for="level">ცოდნის დონე:</label>
+          <input type="range" id="level" name="level" min="1" max="10">
+        </fieldset>
+
+        <label for="message">შეტყობინება:</label>
+        <br>
+        <textarea id="message" name="message" rows="4" cols="40" placeholder="დაწერე აქ..."></textarea>
+        <br><br>
+
+        <button type="submit">გაგზავნა</button>
+        <button type="reset">გასუფთავება</button>
+      </form>
+    </section>
+    <footer>
+    <address>ელფოსტა: example@mail.com</address>
+    <p>&copy; 2026 ჩემი HTML ლექსიკონი</p>
+  </footer>
+
+  <script>
+    console.log("გვერდი ჩაიტვირთა!");
+  </script>
+</body>
+</html>
+
+  </main>
+
+
+
+
+  <main>
+
+</body>
+
+
+
+</html>
